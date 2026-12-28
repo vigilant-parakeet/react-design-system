@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Alert } from '@aseguragonzalez/ui';
+import { Alert } from '@vigilant-parakeet/react-design-system';
 
 // Not dismissible: a state the page is in.
 export function ServiceDegradedAlert() {

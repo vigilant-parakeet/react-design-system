@@ -9,7 +9,7 @@ import {
   Sidebar,
   type LinkComponent,
   type SidebarItem,
-} from '@aseguragonzalez/ui';
+} from '@vigilant-parakeet/react-design-system';
 
 const HomeIcon = () => (
   <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor" aria-hidden="true">

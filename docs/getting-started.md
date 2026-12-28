@@ -8,7 +8,7 @@
 ## Installation
 
 ```bash
-npm install @aseguragonzalez/ui
+npm install @vigilant-parakeet/react-design-system
 ```
 
 ## Import the stylesheet
@@ -17,13 +17,13 @@ Import it once, at the application entry point (`main.tsx`). It holds the design
 every component's styles; without it the components render unstyled:
 
 ```tsx
-import '@aseguragonzalez/ui/index.css';
+import '@vigilant-parakeet/react-design-system/index.css';
 ```
 
 If you only want the CSS custom properties, to style your own markup with the same tokens, import just those:
 
 ```css
-@import '@aseguragonzalez/ui/tokens.css';
+@import '@vigilant-parakeet/react-design-system/tokens.css';
 ```
 
 ## Providers
@@ -37,8 +37,8 @@ Both are optional; add the ones you use, at the root:
 ```tsx
 import { StrictMode } from 'react';
 import { createRoot } from 'react-dom/client';
-import { ThemeProvider, ToastProvider } from '@aseguragonzalez/ui';
-import '@aseguragonzalez/ui/index.css';
+import { ThemeProvider, ToastProvider } from '@vigilant-parakeet/react-design-system';
+import '@vigilant-parakeet/react-design-system/index.css';
 import './theme.css'; // your token overrides, after the package stylesheet
 import { App } from './App';
 
@@ -60,7 +60,7 @@ the label, hint and error and wire the ARIA attributes:
 
 ```tsx
 import { useState } from 'react';
-import { Button, EmailField, SelectField } from '@aseguragonzalez/ui';
+import { Button, EmailField, SelectField } from '@vigilant-parakeet/react-design-system';
 
 function InviteForm() {
   const [email, setEmail] = useState('');
@@ -100,7 +100,7 @@ attributes type-check:
 ```
 
 Each component's props, with their doc comments and defaults, are in its declaration file under
-`node_modules/@aseguragonzalez/ui/dist/` (for example `dist/components/TextField/TextField.d.ts`).
+`node_modules/@vigilant-parakeet/react-design-system/dist/` (for example `dist/components/TextField/TextField.d.ts`).
 
 ## Next.js
 
@@ -111,9 +111,9 @@ import them from Client Components (files that start with `'use client'`). `toke
 
 | Import path | What you get |
 |---|---|
-| `@aseguragonzalez/ui` | Components, hooks and types (ESM and CommonJS) |
-| `@aseguragonzalez/ui/index.css` | Tokens, base styles and every component's styles |
-| `@aseguragonzalez/ui/tokens.css` | CSS custom properties only |
+| `@vigilant-parakeet/react-design-system` | Components, hooks and types (ESM and CommonJS) |
+| `@vigilant-parakeet/react-design-system/index.css` | Tokens, base styles and every component's styles |
+| `@vigilant-parakeet/react-design-system/tokens.css` | CSS custom properties only |
 
 ## Next steps
 

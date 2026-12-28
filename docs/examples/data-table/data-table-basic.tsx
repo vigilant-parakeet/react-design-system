@@ -1,4 +1,4 @@
-import { Badge, DataTable, type TableColumn } from '@aseguragonzalez/ui';
+import { Badge, DataTable, type TableColumn } from '@vigilant-parakeet/react-design-system';
 
 // An interface needs `extends Record<string, unknown>`; a `type` alias satisfies it without one.
 interface ProductRow extends Record<string, unknown> {

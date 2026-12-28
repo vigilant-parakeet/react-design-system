@@ -1,5 +1,5 @@
 import { useState } from 'react';
-import { Button, Modal, ModalBody, ModalFooter, useToast } from '@aseguragonzalez/ui';
+import { Button, Modal, ModalBody, ModalFooter, useToast } from '@vigilant-parakeet/react-design-system';
 
 // Destructive confirmation. Needs a ToastProvider above it (useToast throws without one).
 export function DeleteProjectButton({ projectName, onDelete }: { projectName: string; onDelete: () => Promise<void> }) {

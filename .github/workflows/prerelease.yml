@@ -36,7 +36,7 @@ jobs:
         uses: actions/setup-node@8fccf151e3ba8038c300f83b40c8fd1e94f9c5ce # v7.2.0
         with:
           node-version: 26
-          cache: npm
+          package-manager-cache: false
           registry-url: https://registry.npmjs.org
 
       - run: npm ci
@@ -45,14 +45,14 @@ jobs:
         id: pr
         env:
           GH_TOKEN: ${{ github.token }}
+          INPUT_PREID: ${{ inputs.preid }}
         run: |
-          INPUT_PREID="${{ inputs.preid }}"
           if [ -n "$INPUT_PREID" ]; then
             TAG=$(echo "$INPUT_PREID" | tr '[:upper:]' '[:lower:]' | sed 's/[^a-z0-9-]/-/g;s/^-//;s/-$//')
             echo "tag=${TAG}" >> $GITHUB_OUTPUT
             echo "number=" >> $GITHUB_OUTPUT
           else
-            PR_NUMBER=$(gh pr list --head "${{ github.ref_name }}" --json number --jq '.[0].number' 2>/dev/null || echo "")
+            PR_NUMBER=$(gh pr list --head "$GITHUB_REF_NAME" --json number --jq '.[0].number' 2>/dev/null || echo "")
             if [ -n "$PR_NUMBER" ]; then
               echo "tag=pr-${PR_NUMBER}" >> $GITHUB_OUTPUT
               echo "number=${PR_NUMBER}" >> $GITHUB_OUTPUT
@@ -77,7 +77,7 @@ jobs:
       - name: Publish to npm
         run: |
           npm config delete //registry.npmjs.org/:_authToken
-          if npm view "@aseguragonzalez/ui@${{ steps.version.outputs.value }}" > /dev/null 2>&1; then
+          if npm view "@vigilant-parakeet/react-design-system@${{ steps.version.outputs.value }}" > /dev/null 2>&1; then
             echo "Version already published to npm, skipping."
           else
             npm publish --provenance --tag ${{ steps.pr.outputs.tag }} --access public
@@ -94,7 +94,7 @@ jobs:
           Install this PR's build:
 
           ```sh
-          npm install @aseguragonzalez/ui@${{ steps.pr.outputs.tag }}
+          npm install @vigilant-parakeet/react-design-system@${{ steps.pr.outputs.tag }}
           ```
 
           **Version:** `${{ steps.version.outputs.value }}`
@@ -108,9 +108,9 @@ jobs:
           echo "" >> $GITHUB_STEP_SUMMARY
           echo "Install by version:" >> $GITHUB_STEP_SUMMARY
           echo '```' >> $GITHUB_STEP_SUMMARY
-          echo "npm install @aseguragonzalez/ui@${{ steps.version.outputs.value }}" >> $GITHUB_STEP_SUMMARY
+          echo "npm install @vigilant-parakeet/react-design-system@${{ steps.version.outputs.value }}" >> $GITHUB_STEP_SUMMARY
           echo '```' >> $GITHUB_STEP_SUMMARY
           echo "Install by tag (always points to the latest publish for this identifier):" >> $GITHUB_STEP_SUMMARY
           echo '```' >> $GITHUB_STEP_SUMMARY
-          echo "npm install @aseguragonzalez/ui@${{ steps.pr.outputs.tag }}" >> $GITHUB_STEP_SUMMARY
+          echo "npm install @vigilant-parakeet/react-design-system@${{ steps.pr.outputs.tag }}" >> $GITHUB_STEP_SUMMARY
           echo '```' >> $GITHUB_STEP_SUMMARY

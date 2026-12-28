@@ -1,5 +1,5 @@
 import type { ReactNode } from 'react';
-import { Button, ToastProvider, useToast } from '@aseguragonzalez/ui';
+import { Button, ToastProvider, useToast } from '@vigilant-parakeet/react-design-system';
 
 // Root: wrap the app once, e.g. in main.tsx:
 //   createRoot(document.getElementById('root')!).render(<Providers><App /></Providers>);

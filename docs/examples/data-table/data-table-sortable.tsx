@@ -1,5 +1,5 @@
 import { useEffect, useState } from 'react';
-import { DataTable, Spinner, type SortDirection, type TableColumn } from '@aseguragonzalez/ui';
+import { DataTable, Spinner, type SortDirection, type TableColumn } from '@vigilant-parakeet/react-design-system';
 
 interface OrderRow extends Record<string, unknown> {
   id: string;

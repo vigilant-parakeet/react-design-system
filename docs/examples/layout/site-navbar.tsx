@@ -1,5 +1,5 @@
 import { useSyncExternalStore, type ReactNode } from 'react';
-import { AppShell, Button, Navbar, PageLayout, type NavItem } from '@aseguragonzalez/ui';
+import { AppShell, Button, Navbar, PageLayout, type NavItem } from '@vigilant-parakeet/react-design-system';
 
 const Wordmark = () => <span style={{ fontWeight: 700, fontSize: '1.1rem', letterSpacing: '-0.02em' }}>Acme</span>;
 

@@ -26,14 +26,14 @@ const MUST_BE_ABSENT = ['DataTable', 'Carousel', 'LineChart', 'Modal', 'TextFiel
 // "exports" like a consumer's would be, so "sideEffects" applies.
 const fixtureDir = mkdtempSync(path.join(tmpdir(), 'ui-tree-shaking-'));
 const entry = path.join(fixtureDir, 'main.js');
-writeFileSync(entry, `import { ${IMPORTED} } from '@aseguragonzalez/ui';\nconsole.log(${IMPORTED});\n`);
+writeFileSync(entry, `import { ${IMPORTED} } from '@vigilant-parakeet/react-design-system';\nconsole.log(${IMPORTED});\n`);
 
 let code;
 try {
   const result = await build({
     configFile: false,
     logLevel: 'silent',
-    resolve: { alias: { '@aseguragonzalez/ui': repoRoot } },
+    resolve: { alias: { '@vigilant-parakeet/react-design-system': repoRoot } },
     build: {
       write: false,
       minify: true,

@@ -109,7 +109,7 @@ Router adapter only maps `href` to `to`:
 
 ```tsx
 import { Link as RouterLink } from 'react-router';
-import type { LinkComponent } from '@aseguragonzalez/ui';
+import type { LinkComponent } from '@vigilant-parakeet/react-design-system';
 
 export const RouterLinkAdapter: LinkComponent = ({ href, ...rest }) => <RouterLink to={href} {...rest} />;
 

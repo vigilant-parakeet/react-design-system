@@ -11,7 +11,7 @@ import {
   TextAreaField,
   TextField,
   ToggleField,
-} from '@aseguragonzalez/ui';
+} from '@vigilant-parakeet/react-design-system';
 
 type FormErrors = Partial<Record<string, string>>;
 

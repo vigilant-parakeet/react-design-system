@@ -1,8 +1,8 @@
 {
-  "name": "ui",
+  "name": "react-design-system",
   "image": "mcr.microsoft.com/devcontainers/typescript-node:26",
-  "workspaceFolder": "/workspaces/ui",
-  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/ui,type=bind",
+  "workspaceFolder": "/workspaces/react-design-system",
+  "workspaceMount": "source=${localWorkspaceFolder},target=/workspaces/react-design-system,type=bind",
   "remoteUser": "node",
   "appPort": [6006],
   "portsAttributes": {

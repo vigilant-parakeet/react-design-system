@@ -3,7 +3,7 @@ import { render, screen, waitFor, within } from '@testing-library/react';
 import userEvent from '@testing-library/user-event';
 import { axe } from 'jest-axe';
 import type { ReactElement } from 'react';
-import { ToastProvider } from '@aseguragonzalez/ui';
+import { ToastProvider } from '@vigilant-parakeet/react-design-system';
 import { SessionsByChannelChart, SignupsChart } from './charts/bar-chart';
 import { MetricsDashboard } from './charts/dashboard';
 import { PlanDistributionChart, TrafficSourcesChart } from './charts/donut-chart';

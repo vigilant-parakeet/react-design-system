@@ -4,4 +4,4 @@ set -euo pipefail
 cat > package.json <<'JSON'
 { "name": "admin", "version": "0.0.0", "private": true, "type": "module" }
 JSON
-npm install --silent --no-audit --no-fund react react-dom @aseguragonzalez/ui >/dev/null
+npm install --silent --no-audit --no-fund react react-dom @vigilant-parakeet/react-design-system >/dev/null

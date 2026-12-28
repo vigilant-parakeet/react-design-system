@@ -1,4 +1,4 @@
-import { BarChart, type BarChartSeries } from '@aseguragonzalez/ui';
+import { BarChart, type BarChartSeries } from '@vigilant-parakeet/react-design-system';
 
 // Single series
 const SINGLE_SERIES: BarChartSeries[] = [

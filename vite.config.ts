@@ -53,7 +53,7 @@ export default defineConfig({
       {
         extends: true,
         // docs/examples import the package by name, as a consumer does.
-        resolve: { alias: { '@aseguragonzalez/ui': resolve(__dirname, 'src/index.ts') } },
+        resolve: { alias: { '@vigilant-parakeet/react-design-system': resolve(__dirname, 'src/index.ts') } },
         test: {
           name: 'unit',
           environment: 'jsdom',

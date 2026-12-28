@@ -1,6 +1,6 @@
 # CLAUDE.md
 
-`@aseguragonzalez/ui`, a public React design system on npm. Scripts are in `package.json`; architecture, the layer
+`@vigilant-parakeet/react-design-system`, a public React design system on npm. Scripts are in `package.json`; architecture, the layer
 responsibilities and how to add a primitive or composite are in [docs/contributing.md](docs/contributing.md).
 
 ## Development environment
@@ -14,11 +14,11 @@ worktrees.
 
 `package.json` `files` publishes `docs/*.md` (except `contributing.md`), `docs/patterns/` and `docs/examples/` (except
 the test), so consumers and the Claude Code plugin read the docs of the version they installed. `docs/examples/`
-imports `@aseguragonzalez/ui` like a consumer: `tsconfig.docs.json` (part of `tsc -b` in `npm run build`) and a Vitest
+imports `@vigilant-parakeet/react-design-system` like a consumer: `tsconfig.docs.json` (part of `tsc -b` in `npm run build`) and a Vitest
 alias resolve it to `src/index.ts`. When a component's API changes, update the docs and examples in the same PR.
 
-semantic-release releases only on `feat`, `fix`, `perf` or a breaking change, and not on `fix`/`perf` scoped `deps` or
-`deps-dev` (`.releaserc.json`), so the PR title type has to match what ships:
+release-please keeps a release PR with the next version; merging it publishes to npm. Only `feat`, `fix`, `perf`,
+`revert` or a breaking change start a release, so the PR title type has to match what ships:
 
 - `fix:` for changes to shipped docs or examples, so they reach npm.
 - `docs:` for `README.md`, `CLAUDE.md`, `CONTRIBUTING.md` and `docs/contributing.md`. npm always packs the README, but

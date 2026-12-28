@@ -5,7 +5,7 @@ Accessible, themeable React component library. WCAG 2.1 AA out of the box, zero 
 ## Install
 
 ```bash
-npm install @aseguragonzalez/ui
+npm install @vigilant-parakeet/react-design-system
 ```
 
 ## Setup
@@ -13,13 +13,13 @@ npm install @aseguragonzalez/ui
 Import the stylesheet once at your app entry point:
 
 ```tsx
-import '@aseguragonzalez/ui/index.css';
+import '@vigilant-parakeet/react-design-system/index.css';
 ```
 
 Wrap your app with `ToastProvider` if you use toast notifications:
 
 ```tsx
-import { ToastProvider } from '@aseguragonzalez/ui';
+import { ToastProvider } from '@vigilant-parakeet/react-design-system';
 
 function App() {
   return (
@@ -32,7 +32,7 @@ function App() {
 
 ## Claude Code plugin
 
-This repository is also a Claude Code plugin marketplace. Its `ui` plugin adds a skill that tells Claude which of the guides, examples and type declarations shipped in `node_modules/@aseguragonzalez/ui` to read when it builds forms, page shells, tables, charts or feedback, including in a repository with no UI yet.
+This repository is also a Claude Code plugin marketplace. Its `ui` plugin adds a skill that tells Claude which of the guides, examples and type declarations shipped in `node_modules/@vigilant-parakeet/react-design-system` to read when it builds forms, page shells, tables, charts or feedback, including in a repository with no UI yet.
 
 A product repository declares it in its committed `.claude/settings.json`:
 
@@ -40,7 +40,7 @@ A product repository declares it in its committed `.claude/settings.json`:
 {
   "extraKnownMarketplaces": {
     "ui": {
-      "source": { "source": "github", "repo": "aseguragonzalez/ui" }
+      "source": { "source": "github", "repo": "vigilant-parakeet/react-design-system" }
     }
   },
   "enabledPlugins": {
@@ -60,7 +60,7 @@ The skill reads the docs from the installed package, so they match the version t
 ## Usage
 
 ```tsx
-import { Button, EmailField, TextField } from '@aseguragonzalez/ui';
+import { Button, EmailField, TextField } from '@vigilant-parakeet/react-design-system';
 
 function ContactForm() {
   return (
@@ -113,7 +113,7 @@ See [docs/theming.md](docs/theming.md) for the full token reference.
 | [UX guidelines](docs/ux-guidelines.md) | Forms, feedback, modals, tooltips |
 | [Contributing](docs/contributing.md) | Architecture, scripts, adding components (not in the npm package) |
 
-The npm package ships these guides and examples: they are in `node_modules/@aseguragonzalez/ui/docs/`, matching the installed version.
+The npm package ships these guides and examples: they are in `node_modules/@vigilant-parakeet/react-design-system/docs/`, matching the installed version.
 
 ## Storybook
 

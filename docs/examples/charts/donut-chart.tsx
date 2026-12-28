@@ -1,4 +1,4 @@
-import { DonutChart, type DonutSegment } from '@aseguragonzalez/ui';
+import { DonutChart, type DonutSegment } from '@vigilant-parakeet/react-design-system';
 
 const SEGMENTS: DonutSegment[] = [
   { label: 'Organic', value: 4820 },
