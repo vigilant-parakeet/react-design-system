@@ -1,4 +1,4 @@
-import { RadarChart, type RadarSeries } from '@aseguragonzalez/ui';
+import { RadarChart, type RadarSeries } from '@vigilant-parakeet/react-design-system';
 
 const AXES = ['Speed', 'Reliability', 'Scalability', 'Security', 'Cost', 'Support'];
 

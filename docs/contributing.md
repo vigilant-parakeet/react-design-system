@@ -5,7 +5,7 @@
 Development happens inside the devcontainer — see [Development environment](../CONTRIBUTING.md#development-environment).
 
 ```bash
-git clone https://github.com/aseguragonzalez/ui.git
+git clone https://github.com/vigilant-parakeet/react-design-system.git
 cd ui
 devcontainer up --workspace-folder .
 devcontainer exec --workspace-folder . npm run dev   # Storybook → http://localhost:6006

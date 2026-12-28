@@ -21,6 +21,12 @@ jobs:
     permissions:
       contents: read
 
+  pr-title:
+    if: ${{ github.event_name == 'pull_request' && !github.event.pull_request.draft }}
+    uses: vigilant-parakeet/.github/.github/workflows/pr-title.yml@v1
+    permissions:
+      pull-requests: read
+
   storybook:
     if: ${{ !github.event.pull_request.draft }}
     name: ${{ github.event.pull_request.draft && 'Storybook browser tests (draft)' || 'Storybook browser tests' }}
@@ -59,3 +65,15 @@ jobs:
 
       - name: Storybook browser tests
         run: npm run test:storybook
+
+  required:
+    # A skipped job counts as passed, so on a draft it can't carry the required name.
+    name: ${{ github.event.pull_request.draft && 'Required checks (draft)' || 'Required checks' }}
+    if: ${{ always() && github.event_name == 'pull_request' && !github.event.pull_request.draft }}
+    needs: [quality, pr-title, storybook]
+    runs-on: ubuntu-24.04
+    timeout-minutes: 5
+    steps:
+      - run: jq -e 'all(.result == "success")' <<< "$NEEDS"
+        env:
+          NEEDS: ${{ toJSON(needs) }}

@@ -1,15 +1,15 @@
 ---
 name: ui-design-system
-description: Use when writing or changing React UI in a project that depends on @aseguragonzalez/ui, or when starting a new React app or proof of concept with that design system - forms, page shells and navigation, data tables, charts, toasts, alerts, modals, theming or dark mode. Tells you which of the package's shipped guides, examples and type declarations to read for the task.
+description: Use when writing or changing React UI in a project that depends on @vigilant-parakeet/react-design-system, or when starting a new React app or proof of concept with that design system - forms, page shells and navigation, data tables, charts, toasts, alerts, modals, theming or dark mode. Tells you which of the package's shipped guides, examples and type declarations to read for the task.
 ---
 
-# @aseguragonzalez/ui design system
+# @vigilant-parakeet/react-design-system design system
 
 The package ships its guides and type-checked, tested examples next to its code. Read them from there rather than
 from memory: they match the installed version.
 
 ```
-node_modules/@aseguragonzalez/ui/
+node_modules/@vigilant-parakeet/react-design-system/
   docs/
     getting-started.md      install, stylesheet import, providers, Next.js, package exports
     patterns/               forms.md, layout.md, data-table.md, charts.md, feedback.md
@@ -23,7 +23,7 @@ node_modules/@aseguragonzalez/ui/
 ```
 
 If `docs/` is missing there, the installed version predates 1.9.1, the first with shipped docs: read them at
-https://github.com/aseguragonzalez/ui/tree/main/docs, or suggest upgrading the package.
+https://github.com/vigilant-parakeet/react-design-system/tree/main/docs, or suggest upgrading the package.
 
 When the repository has no UI yet, start from `docs/getting-started.md` (entry point with the stylesheet import and
 providers) and `docs/examples/layout/app-shell.tsx` (application shell); build pages from the examples of each
@@ -44,7 +44,7 @@ pattern. When it already has UI, follow its conventions first and use the docs f
 
 ## Where order matters
 
-- The entry point imports `@aseguragonzalez/ui/index.css` before your own token overrides, so the overrides win.
+- The entry point imports `@vigilant-parakeet/react-design-system/index.css` before your own token overrides, so the overrides win.
 - `ToastProvider` (when you use `useToast`) and `ThemeProvider` (when you use `useTheme`) wrap the components that call
   those hooks; both hooks throw outside their provider.
 

@@ -1,5 +1,5 @@
-import { BarChart, Card, DonutChart, Grid, Heading, LineChart, Stack } from '@aseguragonzalez/ui';
-import type { BarChartSeries, DonutSegment, LineChartSeries } from '@aseguragonzalez/ui';
+import { BarChart, Card, DonutChart, Grid, Heading, LineChart, Stack } from '@vigilant-parakeet/react-design-system';
+import type { BarChartSeries, DonutSegment, LineChartSeries } from '@vigilant-parakeet/react-design-system';
 
 const signups: BarChartSeries[] = [
   {

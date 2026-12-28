@@ -40,7 +40,7 @@ Create a CSS file (e.g. `brand-theme.css`) and import it **after** the design sy
 
 ```tsx
 // main.tsx
-import '@aseguragonzalez/ui/index.css';
+import '@vigilant-parakeet/react-design-system/index.css';
 import './brand-theme.css';   // always after the DS stylesheet
 ```
 
@@ -158,7 +158,7 @@ whenever `<html>` has `data-theme="dark"`. `ThemeProvider` manages that attribut
 `'light'` and `'dark'` set it, and the choice persists in `localStorage` under `storageKey` (default `'ds-theme'`).
 
 ```tsx
-import { SelectField, ThemeProvider, useTheme, type Theme } from '@aseguragonzalez/ui';
+import { SelectField, ThemeProvider, useTheme, type Theme } from '@vigilant-parakeet/react-design-system';
 
 <ThemeProvider defaultTheme="system">
   <App />

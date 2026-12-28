@@ -1,4 +1,4 @@
-import { LineChart, type LineChartSeries } from '@aseguragonzalez/ui';
+import { LineChart, type LineChartSeries } from '@vigilant-parakeet/react-design-system';
 
 const SERIES: LineChartSeries[] = [
   {

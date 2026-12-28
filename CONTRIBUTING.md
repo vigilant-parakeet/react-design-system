@@ -4,7 +4,7 @@ Thank you for taking the time to contribute. This document covers the GitHub wor
 
 ## Before you start
 
-- Check the [open issues](https://github.com/aseguragonzalez/ui/issues) and [pull requests](https://github.com/aseguragonzalez/ui/pulls) to avoid duplicating work.
+- Check the [open issues](https://github.com/vigilant-parakeet/react-design-system/issues) and [pull requests](https://github.com/vigilant-parakeet/react-design-system/pulls) to avoid duplicating work.
 - For significant changes (new components, breaking API changes), open an issue first to discuss the approach before writing code.
 - All contributions must target WCAG 2.1 AA and include axe-core tests. See [docs/accessibility.md](docs/accessibility.md).
 
@@ -87,7 +87,7 @@ Replace <Button variant="outline"> with <Button variant="ghost">.
 
 ## Versioning
 
-This project follows [Semantic Versioning](https://semver.org). Releases are automatic: on every push to `main`, [semantic-release](https://semantic-release.gitbook.io) reads the squashed commit titles and publishes to npm when they include a `feat` (minor), `fix` or `perf` (patch) or a breaking change (major); `chore:`, `docs:` and dependency `fix(deps)` titles publish nothing (`.releaserc.json`). Do not bump the version in `package.json` in your PR.
+This project follows [Semantic Versioning](https://semver.org). [release-please](https://github.com/googleapis/release-please) reads the squashed commit titles on `main` and keeps a release pull request with the next version: `feat` is minor, `fix` is patch and a breaking change is major; other types start no release. Merging that pull request publishes to npm. Do not bump the version in `package.json` in your PR.
 
 ## Code of conduct
 

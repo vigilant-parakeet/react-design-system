@@ -1,4 +1,4 @@
-import { Button, EmailField, SelectField } from '@aseguragonzalez/ui';
+import { Button, EmailField, SelectField } from '@vigilant-parakeet/react-design-system';
 
 const ROLE_OPTIONS = [
   { value: 'admin', label: 'Administrator' },

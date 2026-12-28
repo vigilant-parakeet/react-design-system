@@ -1,5 +1,5 @@
 import { useRef, useState, useSyncExternalStore, type ReactNode } from 'react';
-import { Button, IconButton, Sheet, TextArea, ToastProvider } from '@aseguragonzalez/ui';
+import { Button, IconButton, Sheet, TextArea, ToastProvider } from '@vigilant-parakeet/react-design-system';
 
 const HelpIcon = () => (
   <svg width="18" height="18" viewBox="0 0 20 20" fill="currentColor">

@@ -3,7 +3,7 @@
   "extends": "./tsconfig.app.json",
   "compilerOptions": {
     "tsBuildInfoFile": "./node_modules/.tmp/tsconfig.docs.tsbuildinfo",
-    "paths": { "@aseguragonzalez/ui": ["./src/index.ts"] }
+    "paths": { "@vigilant-parakeet/react-design-system": ["./src/index.ts"] }
   },
   "include": ["docs/examples", "src/styles.css.d.ts"],
   "exclude": ["docs/examples/**/*.test.tsx"]
