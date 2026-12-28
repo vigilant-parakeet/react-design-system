@@ -12,7 +12,7 @@
 
 **Do not open a public GitHub issue for security vulnerabilities.**
 
-Report vulnerabilities privately through [GitHub Security Advisories](https://github.com/your-org/design-system/security/advisories/new). This keeps the details confidential until a fix is released.
+Report vulnerabilities privately through [GitHub Security Advisories](https://github.com/vigilant-parakeet/react-design-system/security/advisories/new). This keeps the details confidential until a fix is released.
 
 ### What to include
 

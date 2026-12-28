@@ -22,8 +22,7 @@ node_modules/@vigilant-parakeet/react-design-system/
                                     (layer: primitives, components or patterns)
 ```
 
-If `docs/` is missing there, the installed version predates 1.9.1, the first with shipped docs: read them at
-https://github.com/vigilant-parakeet/react-design-system/tree/main/docs, or suggest upgrading the package.
+If `docs/` is missing there, read them at https://github.com/vigilant-parakeet/react-design-system/tree/main/docs.
 
 When the repository has no UI yet, start from `docs/getting-started.md` (entry point with the stylesheet import and
 providers) and `docs/examples/layout/app-shell.tsx` (application shell); build pages from the examples of each

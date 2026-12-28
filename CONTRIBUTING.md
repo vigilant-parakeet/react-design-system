@@ -87,7 +87,7 @@ Replace <Button variant="outline"> with <Button variant="ghost">.
 
 ## Versioning
 
-This project follows [Semantic Versioning](https://semver.org). [release-please](https://github.com/googleapis/release-please) reads the squashed commit titles on `main` and keeps a release pull request with the next version: `feat` is minor, `fix` is patch and a breaking change is major; other types start no release. Merging that pull request publishes to npm. Do not bump the version in `package.json` in your PR.
+This project follows [Semantic Versioning](https://semver.org). [release-please](https://github.com/googleapis/release-please) reads the squashed commit titles on `main` and keeps a release pull request with the next version: `feat` is minor, `fix`, `perf` and `revert` are patch and a breaking change is major; other types start no release. Merging that pull request publishes to npm. Do not bump the version in `package.json` in your PR.
 
 ## Code of conduct
 

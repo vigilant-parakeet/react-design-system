@@ -17,8 +17,8 @@ the test), so consumers and the Claude Code plugin read the docs of the version 
 imports `@vigilant-parakeet/react-design-system` like a consumer: `tsconfig.docs.json` (part of `tsc -b` in `npm run build`) and a Vitest
 alias resolve it to `src/index.ts`. When a component's API changes, update the docs and examples in the same PR.
 
-release-please keeps a release PR with the next version; merging it publishes to npm. Only `feat`, `fix` or a breaking
-change start a release, so the PR title type has to match what ships:
+release-please keeps a release PR with the next version; merging it publishes to npm. Only `feat`, `fix`, `perf`,
+`revert` or a breaking change start a release, so the PR title type has to match what ships:
 
 - `fix:` for changes to shipped docs or examples, so they reach npm.
 - `docs:` for `README.md`, `CLAUDE.md`, `CONTRIBUTING.md` and `docs/contributing.md`. npm always packs the README, but
